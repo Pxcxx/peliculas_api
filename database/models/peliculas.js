@@ -17,7 +17,8 @@ module.exports = (sequelize, DataTypes) => {
     title: DataTypes.STRING,
     director: DataTypes.STRING,
     year: DataTypes.INTEGER,
-    comments: DataTypes.TEXT
+    comments: DataTypes.TEXT,
+    imageUrl: DataTypes.STRING
   }, {
     sequelize,
     modelName: 'Peliculas',

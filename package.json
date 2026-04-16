@@ -1,8 +1,10 @@
 {
   "dependencies": {
+    "cloudinary": "^1.35.0",
     "cors": "^2.8.5",
     "dotenv": "^8.0.0",
     "express": "^4.17.1",
+    "multer": "^1.4.4",
     "pg": "^8.10.0",
     "pg-hstore": "^2.3.3",
     "sequelize": "^5.12.3"
@@ -12,8 +14,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "migrate": "npx sequelize-cli db:migrate --env development",
+    "migrate:status": "npx sequelize-cli db:migrate:status --env development",
+    "migrate:undo": "npx sequelize-cli db:migrate:undo --env development",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "pxcxx",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "sequelize-cli": "^6.6.5"
+  }
 }

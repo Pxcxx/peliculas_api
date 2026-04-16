@@ -20,6 +20,10 @@ module.exports = {
       comments: {
         type: Sequelize.TEXT
       },
+      imageUrl: {
+        type: Sequelize.STRING,
+        allowNull: true
+      },
       createdAt: {
         allowNull: false,
         type: Sequelize.DATE
